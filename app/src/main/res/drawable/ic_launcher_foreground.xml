@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Piece body with a tab on top and right, blank on the left -->
+    <path android:fillColor="#F6F1E7"
+        android:pathData="M34,40 L48,40 C48,36 46,34 46,31 C46,27 50,25 54,25 C58,25 62,27 62,31 C62,34 60,36 60,40 L74,40 L74,52 C78,52 80,50 83,50 C87,50 89,54 89,58 C89,62 87,66 83,66 C80,66 78,64 74,64 L74,78 L34,78 L34,64 C38,64 40,66 43,66 C47,66 49,62 49,58 C49,54 47,50 43,50 C40,50 38,52 34,52 Z" />
+    <!-- Leaf accent -->
+    <path android:fillColor="#C8744F"
+        android:pathData="M54,70 C54,62 58,55 66,52 C66,61 62,67 54,70 Z" />
+</vector>
