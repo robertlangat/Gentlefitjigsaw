@@ -25,7 +25,8 @@ import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
-@Config(sdk = [34])
+// Plain Application: these tests only need Room, not the app's startup work.
+@Config(sdk = [34], application = android.app.Application::class)
 class ProgressDaoTest {
     private lateinit var db: AppDatabase
     private lateinit var repo: ProgressRepository

@@ -51,6 +51,6 @@ class GentleFitApp : Application() {
             runCatching { container.catalog.seedBundled() }
             container.catalog.refresh()
         }
-        CatalogRefreshWorker.schedule(this)
+        runCatching { CatalogRefreshWorker.schedule(this) }
     }
 }
